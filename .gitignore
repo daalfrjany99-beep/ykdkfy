@@ -1,0 +1,6 @@
+config/config.local.php
+cron_poll.log
+backups/*.sql
+uploads/invoices/*
+uploads/signatures/*
+!uploads/*/index.html

@@ -1,0 +1,12 @@
+# منع فتح ملفات الإعدادات والملفات المشتركة مباشرة من المتصفح
+<FilesMatch "^(db|functions|session|menu|layout_top|layout_bottom|datepick|page_art|cron_poll|lang|lang_en|config|config\.local|config\.sample)\.php$">
+    Require all denied
+</FilesMatch>
+# منع تحميل ملفات قاعدة البيانات والنسخ والسجلات
+<FilesMatch "(?i)\.(sql|sqlite|db|bak|backup|old|orig|log|ini|env|zip|tar|gz|7z|md|lock)$">
+    Require all denied
+</FilesMatch>
+<FilesMatch "(?i)^(\.env.*|\.gitignore|README.*)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes
